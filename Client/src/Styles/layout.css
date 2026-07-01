@@ -1,0 +1,70 @@
+.ff-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ff-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.ff-main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+.ff-main > * {
+  width: 100%;
+  max-width: var(--ff-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.ff-main > .webApp,
+.ff-main > .AllFoodItemsPage {
+  padding-left: var(--ff-page-padding-x);
+  padding-right: var(--ff-page-padding-x);
+}
+
+@media (min-width: 1024px) {
+  .ff-app {
+    display: grid;
+    grid-template-columns: var(--ff-sidebar-width) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "sidebar header"
+      "sidebar main";
+  }
+
+  .ff-header {
+    grid-area: header;
+  }
+
+  .ff-body {
+    display: contents;
+  }
+
+  .ff-sidebar {
+    grid-area: sidebar;
+  }
+
+  .ff-main {
+    grid-area: main;
+  }
+
+  .ff-page {
+    padding-bottom: 32px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .ff-main > .ff-page,
+  .ff-main > .webApp,
+  .ff-main > .AllFoodItemsPage {
+    padding-bottom: calc(var(--ff-bottom-height) + 24px);
+  }
+}

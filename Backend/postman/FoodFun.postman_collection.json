@@ -1,0 +1,163 @@
+{
+  "info": {
+    "name": "FoodFun API",
+    "description": "FoodFun food delivery platform API collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:4000" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Send OTP",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\"email\": \"user@example.com\"}" },
+            "url": "{{baseUrl}}/api/v1/sendOtp"
+          }
+        },
+        {
+          "name": "Sign Up / Login",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\"email\": \"user@example.com\", \"phoneNumber\": \"9876543210\", \"otp\": \"123456\"}" },
+            "url": "{{baseUrl}}/api/v1/signUp"
+          }
+        },
+        {
+          "name": "Get Me",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/me"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Food",
+      "item": [
+        {
+          "name": "Browse Food Items",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/food-items/browse?search=pizza"
+          }
+        },
+        {
+          "name": "Show All Categories",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/category/showAllCategories"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "item": [
+        {
+          "name": "Get User Orders",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\"email\": \"user@example.com\"}" },
+            "url": "{{baseUrl}}/api/v1/order/allOrder"
+          }
+        },
+        {
+          "name": "Get Order By ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/order/ORDER_ID_HERE"
+          }
+        },
+        {
+          "name": "Cash On Delivery",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"foodItems\": [{\"foodItemName\": \"Pizza\", \"foodItemPrice\": 299, \"quantity\": 1}],\n  \"totalAmount\": 354,\n  \"customerName\": \"John\",\n  \"phone\": \"9876543210\",\n  \"shippingAddress\": {\"street\": \"123 Main St\", \"city\": \"Mumbai\", \"state\": \"MH\", \"zipCode\": \"400001\", \"country\": \"India\"}\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/cashOnDelivery"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "item": [
+        {
+          "name": "Capture Payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"foodItems\": [{\"foodItemName\": \"Pizza\", \"foodItemPrice\": 299, \"quantity\": 1}],\n  \"totalAmount\": 354\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/payment/capturePayment"
+          }
+        },
+        {
+          "name": "Verify Payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{token}}" }
+            ],
+            "body": { "mode": "raw", "raw": "{\"bodyData\": {}}" },
+            "url": "{{baseUrl}}/api/v1/payment/verifyPayment"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Dashboard Stats",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/stats"
+          }
+        },
+        {
+          "name": "Get All Orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/order/getAllOrders"
+          }
+        },
+        {
+          "name": "Update Order Status",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{token}}" }
+            ],
+            "body": { "mode": "raw", "raw": "{\"orderId\": \"ORDER_ID\", \"status\": \"Preparing\"}" },
+            "url": "{{baseUrl}}/api/v1/admin/orders/status"
+          }
+        }
+      ]
+    }
+  ]
+}

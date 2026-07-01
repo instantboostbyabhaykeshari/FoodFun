@@ -1,0 +1,226 @@
+.verify {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: var(--ff-bg);
+
+  padding: 24px;
+
+}
+
+
+
+.verify-content {
+
+  width: 100%;
+
+  max-width: 420px;
+
+  background: var(--ff-surface);
+
+  border-radius: var(--ff-radius-lg);
+
+  padding: 40px 32px;
+
+  box-shadow: var(--ff-shadow);
+
+  border: 1px solid var(--ff-border);
+
+  text-align: center;
+
+}
+
+
+
+.otpVerificationPageDetails h2 {
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  color: var(--ff-text);
+
+  margin-bottom: 12px;
+
+}
+
+
+
+.weHaveSentVerificationCode {
+
+  font-size: 14px;
+
+  color: var(--ff-text-muted);
+
+  line-height: 1.6;
+
+  margin-bottom: 28px;
+
+}
+
+
+
+.weHaveSentVerificationCode strong {
+
+  color: var(--ff-primary);
+
+  font-weight: 600;
+
+}
+
+
+
+.otpVerificationForm {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 24px;
+
+}
+
+
+
+.verifyOtpInput {
+
+  width: 44px !important;
+
+  height: 52px;
+
+  border: 2px solid var(--ff-border) !important;
+
+  border-radius: var(--ff-radius-sm) !important;
+
+  font-size: 20px !important;
+
+  font-weight: 700 !important;
+
+  text-align: center;
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.verifyOtpInput:focus {
+
+  border-color: var(--ff-primary) !important;
+
+  box-shadow: 0 0 0 3px var(--ff-primary-light);
+
+}
+
+
+
+.verifyEmailButton {
+
+  width: 100%;
+
+  padding: 14px;
+
+  background: var(--ff-primary);
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  border-radius: var(--ff-radius);
+
+  border: none;
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.verifyEmailButton:hover {
+
+  background: var(--ff-primary-dark);
+
+}
+
+
+
+.resendOTP {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  margin-top: 20px;
+
+  color: var(--ff-primary);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: color var(--ff-transition);
+
+}
+
+
+
+.resendOTP:hover {
+
+  color: var(--ff-primary-dark);
+
+}
+
+
+
+.spinnerDiv {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: 100vh;
+
+}
+
+
+
+.spinner {
+
+  width: 40px;
+
+  height: 40px;
+
+  border: 3px solid var(--ff-border);
+
+  border-top-color: var(--ff-primary);
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+
+}
+
+
+
+@keyframes spin {
+
+  to { transform: rotate(360deg); }
+
+}
+

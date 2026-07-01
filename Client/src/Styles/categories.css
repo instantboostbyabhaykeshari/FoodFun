@@ -1,0 +1,114 @@
+.mid {
+  padding: 0 0 var(--ff-section-gap);
+}
+
+.topCategories {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding: 0 4px;
+  gap: 12px;
+}
+
+.topCategories h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ff-text);
+  letter-spacing: -0.02em;
+}
+
+.categoriesSubtitle {
+  font-size: 13px;
+  color: var(--ff-text-muted);
+  margin-top: 4px;
+}
+
+.seeAllLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ff-primary);
+  transition: color var(--ff-transition);
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.seeAllLink:hover {
+  color: var(--ff-primary-dark);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.CategoriesLinkClassName {
+  text-decoration: none;
+  color: inherit;
+}
+
+.categoryCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 10px;
+  background: var(--ff-surface);
+  border-radius: var(--ff-radius-lg);
+  border: 1px solid var(--ff-border);
+  transition: all var(--ff-transition);
+  box-shadow: var(--ff-shadow);
+}
+
+.categoryCard:hover {
+  border-color: var(--ff-primary);
+  box-shadow: var(--ff-shadow-hover);
+  transform: translateY(-3px);
+}
+
+.categoryCard p {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ff-text);
+  text-align: center;
+}
+
+.showCategories {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  background: var(--ff-primary-light);
+}
+
+.cat-0 { background: linear-gradient(135deg, #fff5eb, #fed7aa); }
+.cat-1 { background: linear-gradient(135deg, #fef3c7, #fde68a); }
+.cat-2 { background: linear-gradient(135deg, #d8f3dc, #b7e4c7); }
+.cat-3 { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+
+@media (min-width: 640px) {
+  .top {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .top {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .showCategories {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+  }
+
+  .categoryCard p {
+    font-size: 11px;
+  }
+}

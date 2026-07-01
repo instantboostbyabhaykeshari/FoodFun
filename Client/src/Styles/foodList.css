@@ -1,0 +1,76 @@
+.featuredCard {
+  background: var(--ff-surface);
+  border-radius: var(--ff-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--ff-border);
+  transition: all var(--ff-transition);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--ff-shadow);
+}
+
+.featuredCard:hover {
+  box-shadow: var(--ff-shadow-hover);
+  transform: translateY(-4px);
+  border-color: rgba(232, 93, 4, 0.3);
+}
+
+.featuredCardImageWrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.featuredCardImage {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.featuredCard:hover .featuredCardImage {
+  transform: scale(1.05);
+}
+
+.featuredCardTag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--ff-primary);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.featuredCardBody {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.featuredCardBody h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--ff-text);
+}
+
+.featuredCardBody p {
+  font-size: 13px;
+  color: var(--ff-text-muted);
+  line-height: 1.5;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.featuredCardPrice {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ff-primary);
+}

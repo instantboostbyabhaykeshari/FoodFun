@@ -1,0 +1,354 @@
+.order-page {
+
+  min-height: 100vh;
+
+  background: var(--ff-bg);
+
+}
+
+
+
+.orderPageContent {
+
+  padding-top: 8px;
+
+}
+
+
+
+.myOrder {
+
+  margin-bottom: 20px;
+
+}
+
+
+
+.myOrder p {
+
+  font-size: 1.375rem;
+
+  font-weight: 700;
+
+}
+
+
+
+.orderToggle {
+
+  display: flex;
+
+  background: var(--ff-surface);
+
+  border-radius: var(--ff-radius);
+
+  padding: 4px;
+
+  margin-bottom: 20px;
+
+  border: 1px solid var(--ff-border);
+
+  box-shadow: var(--ff-shadow);
+
+}
+
+
+
+.orderToggle > div {
+
+  flex: 1;
+
+  padding: 12px;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  border-radius: var(--ff-radius-sm);
+
+  cursor: pointer;
+
+  transition: all var(--ff-transition);
+
+  color: var(--ff-text-muted);
+
+}
+
+
+
+.toggleActive {
+
+  background: var(--ff-primary);
+
+  color: white;
+
+}
+
+
+
+.toggleInactive:hover {
+
+  color: var(--ff-primary);
+
+  background: var(--ff-primary-light);
+
+}
+
+
+
+.loadingDiv {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 60px;
+
+}
+
+
+
+.loading {
+
+  width: 40px;
+
+  height: 40px;
+
+  border: 3px solid var(--ff-border);
+
+  border-top-color: var(--ff-primary);
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+
+}
+
+
+
+@keyframes spin {
+
+  to { transform: rotate(360deg); }
+
+}
+
+
+
+.no-orders {
+
+  text-align: center;
+
+  padding: 60px 24px;
+
+  background: var(--ff-surface);
+
+  border-radius: var(--ff-radius);
+
+  border: 1px dashed var(--ff-border);
+
+  color: var(--ff-text-muted);
+
+}
+
+
+
+.order-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+
+
+.orderCcard {
+
+  background: var(--ff-surface);
+
+  border-radius: var(--ff-radius);
+
+  border: 1px solid var(--ff-border);
+
+  box-shadow: var(--ff-shadow);
+
+  overflow: hidden;
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.orderCcard:hover {
+
+  box-shadow: var(--ff-shadow-hover);
+
+}
+
+
+
+.orderStatusNumberDetails {
+
+  padding: 16px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  border-bottom: 1px solid var(--ff-border);
+
+  background: var(--ff-bg);
+
+}
+
+
+
+.ordernumber {
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+}
+
+
+
+.orderStatus {
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  padding: 4px 12px;
+
+  border-radius: 20px;
+
+  background: var(--ff-primary-light);
+
+}
+
+
+
+.order-details {
+
+  padding: 12px 16px;
+
+}
+
+
+
+.order-item {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 8px 0;
+
+  font-size: 14px;
+
+  border-bottom: 1px solid var(--ff-border);
+
+}
+
+
+
+.order-item:last-child {
+
+  border-bottom: none;
+
+}
+
+
+
+.item-name {
+
+  flex: 1;
+
+  font-weight: 500;
+
+}
+
+
+
+.item-quantity {
+
+  color: var(--ff-text-muted);
+
+  margin: 0 12px;
+
+}
+
+
+
+.item-price {
+
+  font-weight: 600;
+
+  color: var(--ff-primary);
+
+}
+
+
+
+.order-total {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 14px 16px;
+
+  font-weight: 700;
+
+  border-top: 1px solid var(--ff-border);
+
+  background: var(--ff-bg);
+
+}
+
+
+
+.track-order-btn {
+
+  display: block;
+
+  text-align: center;
+
+  margin: 0 16px 16px;
+
+  padding: 12px;
+
+  background: var(--ff-primary);
+
+  color: white;
+
+  border-radius: var(--ff-radius-sm);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.track-order-btn:hover {
+
+  background: var(--ff-primary-dark);
+
+}
+

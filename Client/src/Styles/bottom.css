@@ -1,0 +1,150 @@
+.bottom {
+
+  background: var(--ff-surface);
+
+  width: 100%;
+
+  height: var(--ff-bottom-height);
+
+  position: fixed;
+
+  bottom: 0;
+
+  left: 0;
+
+  right: 0;
+
+  display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;
+
+  border-top: 1px solid var(--ff-border);
+
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.04);
+
+  z-index: 900;
+
+  padding-bottom: env(safe-area-inset-bottom, 0);
+
+}
+
+
+
+.bottom > a {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 4px;
+
+  padding: 8px 12px;
+
+  min-width: 64px;
+
+  border-radius: var(--ff-radius-sm);
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.bottom > a p {
+
+  font-size: 11px;
+
+  font-weight: 500;
+
+  text-align: center;
+
+}
+
+
+
+.bottomLinkActive {
+
+  color: var(--ff-primary);
+
+}
+
+
+
+.bottomLinkActive p {
+
+  font-weight: 600;
+
+}
+
+
+
+.bottomLinkInactive {
+
+  color: var(--ff-text-muted);
+
+}
+
+
+
+.bottomLinkInactive:hover {
+
+  color: var(--ff-primary);
+
+  background: var(--ff-primary-light);
+
+}
+
+
+
+.iconColorSize {
+
+  font-size: 1.25rem;
+
+}
+
+.bottomCartLink {
+  position: relative;
+}
+
+.bottomCartIconWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottomCartBadge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: var(--ff-primary);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+}
+
+
+
+@media (min-width: 768px) {
+
+  .bottom {
+
+    display: none;
+
+  }
+
+}
+

@@ -1,0 +1,132 @@
+.AllFoodItemsPage {
+  padding-bottom: calc(var(--ff-bottom-height) + 16px);
+  min-height: 100vh;
+  background: var(--ff-bg);
+}
+
+.menuPageHeader {
+  padding: 20px 0 0;
+}
+
+.menuPageHeaderText h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ff-text);
+  letter-spacing: -0.02em;
+}
+
+.menuPageHeaderText p {
+  font-size: 14px;
+  color: var(--ff-text-muted);
+  margin-top: 6px;
+}
+
+.AllFoodItemsPage .searchBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: var(--ff-section-gap) 0;
+  padding: 0 16px;
+  background: var(--ff-surface);
+  border-radius: var(--ff-radius-lg);
+  box-shadow: var(--ff-shadow-card);
+  border: 2px solid var(--ff-border);
+  color: var(--ff-text-muted);
+  transition: all var(--ff-transition);
+}
+
+.AllFoodItemsPage .searchBar:focus-within {
+  border-color: var(--ff-primary);
+  box-shadow: var(--ff-shadow-hover);
+}
+
+.AllFoodItemsPage .searchBar input {
+  flex: 1;
+  border: none;
+  padding: 14px 0;
+  font-size: 14px;
+  outline: none;
+  background: transparent;
+}
+
+.foodListingDiv {
+  margin-bottom: 8px;
+}
+
+.foodListing {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0 12px;
+  scrollbar-width: none;
+}
+
+.foodListing::-webkit-scrollbar {
+  display: none;
+}
+
+.foodListing > div {
+  padding: 10px 18px;
+  border-radius: 24px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all var(--ff-transition);
+  border: 2px solid var(--ff-border);
+  background: var(--ff-surface);
+  color: var(--ff-text-muted);
+}
+
+.foodListing > div:hover {
+  border-color: var(--ff-primary);
+  color: var(--ff-primary);
+  background: var(--ff-primary-light);
+}
+
+.foodListing > div.active {
+  background: var(--ff-primary);
+  color: white;
+  border-color: var(--ff-primary);
+  box-shadow: var(--ff-shadow-hover);
+}
+
+.foodGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  padding: 8px 0 16px;
+}
+
+.noFoodExistForThisCategory {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--ff-text-muted);
+  font-size: 15px;
+  background: var(--ff-surface);
+  border-radius: var(--ff-radius-lg);
+  border: 1px dashed var(--ff-border);
+}
+
+.allFoodItemsLoaderDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+.allFoodItemsLoader {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--ff-border);
+  border-top-color: var(--ff-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@media (min-width: 768px) {
+  .AllFoodItemsPage {
+    padding-bottom: 32px;
+  }
+}

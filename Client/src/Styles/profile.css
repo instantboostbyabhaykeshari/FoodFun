@@ -1,0 +1,230 @@
+.profilePage {
+
+  min-height: 100vh;
+
+  background: var(--ff-bg);
+
+}
+
+
+
+.profileContent {
+
+  padding-top: 8px;
+
+}
+
+
+
+.user {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding: 32px 24px;
+
+  background: linear-gradient(135deg, var(--ff-primary-light) 0%, var(--ff-surface) 100%);
+
+  border-bottom: 1px solid var(--ff-border);
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.userAvatar {
+
+  width: 80px;
+
+  height: 80px;
+
+  border-radius: 50%;
+
+  background: var(--ff-primary);
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  margin-bottom: 16px;
+
+  box-shadow: var(--ff-shadow);
+
+}
+
+
+
+.userNameGmail {
+
+  text-align: center;
+
+}
+
+
+
+.userNameGmail h3 {
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  margin-bottom: 4px;
+
+}
+
+
+
+.userNameGmail p {
+
+  font-size: 13px;
+
+  color: var(--ff-text-muted);
+
+}
+
+
+
+.profileMenu {
+
+  padding: 8px 16px;
+
+}
+
+
+
+.profileMenuItem {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 16px;
+
+  background: var(--ff-surface);
+
+  border-radius: var(--ff-radius);
+
+  margin-bottom: 8px;
+
+  border: 1px solid var(--ff-border);
+
+  cursor: pointer;
+
+  transition: all var(--ff-transition);
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+}
+
+
+
+.profileMenuItem:hover {
+
+  border-color: var(--ff-primary);
+
+  background: var(--ff-primary-light);
+
+  color: var(--ff-primary);
+
+}
+
+
+
+.profileMenuIcon {
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: var(--ff-radius-sm);
+
+  background: var(--ff-primary-light);
+
+  color: var(--ff-primary);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 18px;
+
+  flex-shrink: 0;
+
+}
+
+
+
+.logout {
+
+  margin: 16px;
+
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  border: 2px solid var(--ff-danger);
+
+  border-radius: var(--ff-radius);
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: var(--ff-danger);
+
+  background: var(--ff-danger-light);
+
+  cursor: pointer;
+
+  transition: all var(--ff-transition);
+
+}
+
+
+
+.logout:hover {
+
+  background: var(--ff-danger);
+
+  color: white;
+
+}
+
+
+
+@media (min-width: 768px) {
+
+  .profileMenu {
+
+    max-width: var(--ff-max-width);
+
+    margin: 0 auto;
+
+  }
+
+}
+
